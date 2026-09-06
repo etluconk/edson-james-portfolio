@@ -1,1 +1,1 @@
-# Edson James portfolio website
+I like making things, like video games and music.
