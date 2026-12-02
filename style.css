@@ -57,7 +57,7 @@ article {
     max-width: 500px;
 
     padding-top: 0px;
-    padding-bottom: calc(60px + (100vh - 100dvh));
+    padding-bottom: calc(100px + (100vh - 100dvh));
     padding-left: 27px;
     padding-right: 27px;
     overscroll-behavior: contain;
